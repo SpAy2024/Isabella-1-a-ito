@@ -9,29 +9,36 @@
 </head>
 <body>
 <main class="invitation">
+<div class="bubbles" aria-hidden="true">
+  <i style="--x:6%;--s:18px;--t:11s;--d:0s"></i><i style="--x:18%;--s:9px;--t:9s;--d:3s"></i>
+  <i style="--x:34%;--s:26px;--t:14s;--d:6s"></i><i style="--x:57%;--s:12px;--t:10s;--d:1s"></i>
+  <i style="--x:73%;--s:22px;--t:13s;--d:4s"></i><i style="--x:88%;--s:14px;--t:12s;--d:7s"></i>
+</div>
 <section class="welcome" id="welcome">
   <div class="welcome-card">
     <p class="eyebrow">¡Una aventura muy especial!</p>
     <h1>Marjorie<br><span>Isabella</span></h1>
     <p class="welcome-copy">Celebremos juntos mi primer añito</p>
-    <button class="primary-button" id="openInvite">Abrir invitación <span>♥</span></button>
+    <button class="primary-button" id="openInvite">Abrir invitación <span aria-hidden="true">♥</span></button>
     <p class="small-note">Tenemos una celebración preparada para ti</p>
   </div>
 </section>
 <section class="details" id="details" hidden>
   <div class="top-copy">
-    <p class="first-birthday"><span>Mi</span> 1er añito <span class="sparkle">✦</span></p>
+    <p class="first-birthday"><span class="mi">Mi</span> 1er añito <span class="sparkle">✦</span></p>
     <h2>¡Celebremos juntos!</h2>
     <p class="at-home">en mi domicilio</p>
   </div>
-  <div class="event-info">
-    <div class="date-block"><strong>7</strong><span>Marzo</span></div>
-    <div class="event-divider"></div>
-    <div class="time-block"><strong>17:00</strong><span>hrs.</span></div>
+  <div>
+    <div class="event-info">
+      <div class="date-block"><strong>7</strong><span>Marzo</span></div>
+      <div class="event-divider"></div>
+      <div class="time-block"><strong>17:00</strong><span>hrs.</span></div>
+    </div>
+    <p class="dont-miss">¡No faltes!</p>
   </div>
-  <p class="dont-miss">¡No faltes!</p>
   <section class="countdown-wrap">
-    <p class="countdown-title">Falta muy poquito</p>
+    <p class="countdown-title">🐚 Falta muy poquito 🐚</p>
     <div class="countdown" id="countdown">
       <div><strong id="days">--</strong><span>Días</span></div>
       <div><strong id="hours">--</strong><span>Horas</span></div>
@@ -40,12 +47,14 @@
     </div>
   </section>
   <div class="action-area">
-    <a class="action-button whatsapp" id="whatsappButton" href="#" target="_blank" rel="noopener">Confirmar por WhatsApp</a>
-    <a class="action-button maps" id="mapsButton" href="#" target="_blank" rel="noopener">Ver ubicación</a>
+    <a class="action-button whatsapp" id="whatsappButton" href="#" target="_blank" rel="noopener">💬 Confirmar por WhatsApp</a>
+    <a class="action-button maps" id="mapsButton" href="#" target="_blank" rel="noopener">📍 Ver ubicación</a>
     <button class="music-button" id="musicButton">♫ Activar música</button>
   </div>
-  <p class="closing">Con mucho cariño,<br><strong>Marjorie Isabella</strong></p>
-  <p class="footer-note">¡Te esperamos para compartir un día inolvidable!</p>
+  <div class="closing-card">
+    <p class="closing">Con mucho cariño,<strong>Marjorie Isabella</strong></p>
+    <p class="footer-note">¡Te esperamos para compartir un día inolvidable!</p>
+  </div>
 </section>
 </main>
 <audio id="backgroundMusic" src="assets/musica.mp3" loop preload="none"></audio>

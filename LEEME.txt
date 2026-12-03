@@ -1,0 +1,11 @@
+INVITACIÓN WEB - MARJORIE ISABELLA
+Fecha: 7 de marzo de 2027, 17:00 (hora de Bolivia).
+WhatsApp: +591 67794828.
+Ubicación: enlace de Google Maps entregado por el usuario.
+
+La invitación incluye cuenta regresiva, botón de WhatsApp, ubicación y control de música.
+Para agregar música, coloca un archivo MP3 llamado musica.mp3 dentro de assets.
+La música requiere que el invitado toque el botón.
+
+Publicación gratuita: sube todos los archivos de esta carpeta a Netlify Drop o GitHub Pages.
+Mantén index.html en la raíz y la imagen dentro de assets.

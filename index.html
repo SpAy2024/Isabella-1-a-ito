@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08a8cf">
+<title>Marjorie Isabella | Mi primer añito</title>
+<link rel="preload" as="image" href="assets/fondo-moana.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="invitation">
+<section class="welcome" id="welcome">
+  <div class="welcome-card">
+    <p class="eyebrow">¡Una aventura muy especial!</p>
+    <h1>Marjorie<br><span>Isabella</span></h1>
+    <p class="welcome-copy">Celebremos juntos mi primer añito</p>
+    <button class="primary-button" id="openInvite">Abrir invitación <span>♥</span></button>
+    <p class="small-note">Tenemos una celebración preparada para ti</p>
+  </div>
+</section>
+<section class="details" id="details" hidden>
+  <div class="top-copy">
+    <p class="first-birthday"><span>Mi</span> 1er añito <span class="sparkle">✦</span></p>
+    <h2>¡Celebremos juntos!</h2>
+    <p class="at-home">en mi domicilio</p>
+  </div>
+  <div class="event-info">
+    <div class="date-block"><strong>7</strong><span>Marzo</span></div>
+    <div class="event-divider"></div>
+    <div class="time-block"><strong>17:00</strong><span>hrs.</span></div>
+  </div>
+  <p class="dont-miss">¡No faltes!</p>
+  <section class="countdown-wrap">
+    <p class="countdown-title">Falta muy poquito</p>
+    <div class="countdown" id="countdown">
+      <div><strong id="days">--</strong><span>Días</span></div>
+      <div><strong id="hours">--</strong><span>Horas</span></div>
+      <div><strong id="minutes">--</strong><span>Min</span></div>
+      <div><strong id="seconds">--</strong><span>Seg</span></div>
+    </div>
+  </section>
+  <div class="action-area">
+    <a class="action-button whatsapp" id="whatsappButton" href="#" target="_blank" rel="noopener">Confirmar por WhatsApp</a>
+    <a class="action-button maps" id="mapsButton" href="#" target="_blank" rel="noopener">Ver ubicación</a>
+    <button class="music-button" id="musicButton">♫ Activar música</button>
+  </div>
+  <p class="closing">Con mucho cariño,<br><strong>Marjorie Isabella</strong></p>
+  <p class="footer-note">¡Te esperamos para compartir un día inolvidable!</p>
+</section>
+</main>
+<audio id="backgroundMusic" src="assets/musica.mp3" loop preload="none"></audio>
+<script src="config.js"></script><script src="script.js"></script>
+</body></html>
